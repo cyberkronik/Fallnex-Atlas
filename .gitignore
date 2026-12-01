@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+**/.next/
+**/node_modules/
+**/__pycache__/
+**/.pytest_cache/
+**/.venv/
+**/dist/
+**/.coverage
